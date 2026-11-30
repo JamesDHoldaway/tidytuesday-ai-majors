@@ -118,7 +118,7 @@ tidy(salary_model) |>
   kable(digits = 3,
   col.names = c("Term", "Estimate", "Std. Error", "t", "p-value"))
 ```
-The correlation is nearly zero (r = 0.005), and the model's slope isn't significant (p = 0.94). In this data, AI exposure explains almost none of the variation in starting salary. 
+The correlation is close to zero (r = 0.005). AI exposure explains pretty much none of the variation in starting salary in this data set.
 
 \newpage
 
@@ -188,8 +188,7 @@ exposure_types |>
   kable(digits = 0, col.names = c("Exposure Type", "Predicted Salary", "Statistics' Salary"))
 ```
 
-
-The picture changes when exposure is split by the type of AI. Image AI exposure has a moderate positive relationship with salary (r = 0.331), and language AI exposure has a weak negative one (r = -0.155). The two types of exposure pull in opposite directions, which may help explain why the combined score was flat. For image AI exposure, the trend line predicts about $52k at Statistics' exposure level. Statistics earns about $8k more than that. For language AI exposure, the line predicts about $44k. Statistics is about $16k above the line.  
+The type of AI changes the discussion. Image AI exposure has a moderate positive relationship with salary (r = 0.331). Language AI exposure has a weak negative one (r = -0.155). The two types of exposure pull in opposite directions. This may explain why the combined score's trend line was flat. For image AI exposure, the line predicts about $52k at Statistics' AI exposure level. Statistics earns about $8k more than that. For language AI exposure, the line predicts about $44k. Statistics is about $16k above the line.  
 
 # Conclusion 
 
